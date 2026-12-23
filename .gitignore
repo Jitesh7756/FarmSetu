@@ -1,0 +1,42 @@
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# Python
+**/.venv/
+**/venv/
+**/__pycache__/
+**/*.pyc
+**/.pytest_cache/
+
+# Databases and backups
+**/*.db
+**/*.sqlite
+**/*.sqlite3
+**/*.bak
+
+# Uploaded files
+backend/uploads/
+
+# Node.js
+**/node_modules/
+admin_dashboard/dist/
+admin_dashboard/dist-ssr/
+
+# Flutter generated files
+farmer_app/.dart_tool/
+farmer_app/.flutter-plugins-dependencies
+farmer_app/.pub-cache/
+farmer_app/.pub/
+farmer_app/build/
+
+# Logs and temporary files
+**/*.log
+**/*.local
+.DS_Store
+
+# Local editor settings and inspection files
+.vscode/
+FarmSetu_inspection.txt

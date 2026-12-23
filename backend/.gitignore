@@ -1,0 +1,32 @@
+
+# Python virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Local databases and backups
+*.db
+*.sqlite
+*.sqlite3
+*.bak
+
+# Uploaded farmer images and files
+uploads/
+
+# Logs
+*.log
+
+# IDE settings
+.vscode/
+.idea/
+
+# This tells Git which files and folders should not be uploaded to the repository.

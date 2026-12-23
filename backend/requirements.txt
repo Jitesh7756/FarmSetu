@@ -1,0 +1,29 @@
+# Backend framework
+fastapi[standard]
+sqlalchemy
+
+# Database
+psycopg[binary]
+
+# Environment configuration
+python-dotenv
+pydantic-settings
+
+# File uploads
+python-multipart
+
+# Authentication and password security
+PyJWT
+pwdlib[argon2]
+
+# AI disease detection
+onnxruntime
+numpy
+Pillow
+
+
+# This file maintains a list of the Python libraries our project requires.
+
+# For example, if another developer downloads FarmSetu, they can install the same dependencies using:
+# ----->>> pip install -r requirements.txt
+
