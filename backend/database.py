@@ -4,6 +4,11 @@ from pathlib import Path
 
 from sqlalchemy import create_engine
 from sqlalchemy.orm import declarative_base, sessionmaker
+from dotenv import load_dotenv
+
+
+# Load local backend settings before reading DATABASE_URL.
+load_dotenv(Path(__file__).resolve().parent / ".env", override=False)
 
 
 # Local development uses SQLite by default.
